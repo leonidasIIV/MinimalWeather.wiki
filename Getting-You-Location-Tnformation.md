@@ -14,6 +14,7 @@ The first number in your geo coords is your latitude and the second number is yo
 
 ### Configuring the MinimalWeather Gadets
 The MinimalWeather gadets use the latitude and longitude values globally. To configure the latitude and longigude, load the GlobalSettings gadget.
+
 ![](https://raw.githubusercontent.com/leonidasIIV/MinimalWeather/master/Wiki/getting-you-location-information-3.png)
 
 Type in the latitude into the lat field and press enter. Repeat for longitude in the lon field. 
