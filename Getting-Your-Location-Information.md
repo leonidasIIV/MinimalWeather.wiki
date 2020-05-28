@@ -1,7 +1,7 @@
 Latitude and Longitude allow you to specify a location on the globe. These gadgets use this information to perform the weather data lookups with OpenWeatherMap.com. 
 
 ### Finding you Latitude and Longitude
-To locate the proper latitude and longitude values from OpenWeatherMaps.com for your desired location, you must visit OpenWeatherMap.com's find page.[https://openweathermap.org/find](https://openweathermap.org/find)
+To locate the proper latitude and longitude values from OpenWeatherMaps.com for your desired location, you must visit OpenWeatherMap.com's find page. [https://openweathermap.org/find](https://openweathermap.org/find)
 
 ![](https://raw.githubusercontent.com/leonidasIIV/MinimalWeather/master/Wiki/getting-you-location-information-1.png)
 
